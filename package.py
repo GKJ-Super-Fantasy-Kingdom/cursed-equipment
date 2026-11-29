@@ -18,7 +18,7 @@ files = {
     "LICENSE": root / "LICENSE",
     "plugins/CursedEquipment.dll": root / "bin" / "Release" / framework / "CursedEquipment.dll",
     "manifest.json": listing / "manifest.json",
-    "README.md": listing / "DETAILS.md",
+    "README.md": listing / "README.md",
     "CHANGELOG.md": root / "CHANGELOG.md",
     "icon.png": listing / "icon.png",
 }

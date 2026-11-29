@@ -2,6 +2,14 @@
 
 Ten pieces of cursed equipment join the Blacksmith's stock in Super Fantasy Kingdom. Each gives its wearer an advantage and a drawback. A plum-and-crimson smith's frame identifies cursed offers at a glance.
 
+## Installation
+
+Get the released mod from [Thunderstore](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedEquipment/).
+
+1. In Thunderstore Mod Manager or r2modman, open a **Super Fantasy Kingdom** profile.
+2. Install **CursedEquipment** by **GKJ**. Allow the manager to install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
+3. Select **Start modded** and visit the Blacksmith. For manual installation, place `plugins/CursedEquipment.dll` from the ZIP in your profile's `BepInEx/plugins` directory.
+
 ## Features
 
 - Ten rare items with original pixel-art icons and the same plum-and-crimson card treatment as Cursed Relics, with native focus and rarity.
@@ -17,6 +25,14 @@ Ten pieces of cursed equipment join the Blacksmith's stock in Super Fantasy King
 2. Equip a purchase using the game's item controls. Use the Magnet to remove and redistribute gear.
 3. Keep Cursed Equipment enabled when continuing a kingdom containing its items.
 4. The Blacksmith rotation determines equipment availability. The optional Cursed Relics chance setting governs its own eligible chest rewards.
+
+## Compatibility
+
+- Tested on Super Fantasy Kingdom **0.8.070** alongside the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
+- [Cursed Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/), [Nights of Terror](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/NightsOfTerror/), and [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/) are optional. Cursed Relics affects your run, and cursed equipment affects its wearer.
+- Cursed Equipment uses the native equipment slots, restrictions, item pickups and saves. Losing the last Bitter Chalice or dying cancels pending heals.
+- Spellglass affects damaging circular projectile searches. Fang, Lantern, Quarrel and Emberwake use qualifying unit hits that reach enemy Health. Plate, Locket and Halo apply to Health damage after the wall and Shields.
+- Tested alongside [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
 
 ## Screenshots
 
@@ -106,24 +122,22 @@ All ten Blacksmith cards appear below at 1.5× UI scale. Each Gift and Curse is 
 
 **Curse** Deal half damage for 8s.
 
-## Compatibility
+## Development
 
-- Tested on Super Fantasy Kingdom **0.8.070** alongside the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
-- [Cursed Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/CursedRelics/), [Nights of Terror](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/NightsOfTerror/), and [Hold the Line](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/HoldTheLine/) are optional. Cursed Relics affects your run, and cursed equipment affects its wearer.
-- Cursed Equipment uses the native equipment slots, restrictions, item pickups and saves. Losing the last Bitter Chalice or dying cancels pending heals.
-- Spellglass affects damaging circular projectile searches. Fang, Lantern, Quarrel and Emberwake use qualifying unit hits that reach enemy Health. Plate, Locket and Halo apply to Health damage after the wall and Shields.
-- Tested alongside [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
+Set the build inputs in the [contributor guide](CONTRIBUTING.md#build-and-test) before running the build or package commands.
 
-## Installation
+See the [contribution guide](CONTRIBUTING.md) for builds, tests and issue reports. The [0.2.3 playtest notes](docs/release-0.2.3/README.md) document the earlier 0.8.068 copied-kingdom tests.
 
-1. In Thunderstore Mod Manager or r2modman, open a **Super Fantasy Kingdom** profile.
-2. Install **CursedEquipment** by **GKJ**. Allow the manager to install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/).
-3. Select **Start modded** and visit the Blacksmith. For manual installation, place `plugins/CursedEquipment.dll` from the ZIP in your profile's `BepInEx/plugins` directory.
+See the [Thunderstore player guide](thunderstore/README.md) for the packaged README source.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for workflow and issue reports.
+
+## License and Credits
+
+The original mod code is available under the [MIT License](LICENSE). Super Fantasy Kingdom and its assets retain their respective ownership.
 
 ## Support
 
 [Support GKJ Games on Ko-fi](https://ko-fi.com/gkj_games)
-
-## Development
-
-See the [contribution guide](CONTRIBUTING.md) for builds, tests and issue reports. The [0.2.3 playtest notes](docs/release-0.2.3/README.md) document the earlier 0.8.068 copied-kingdom tests. The original mod code is available under the [MIT License](LICENSE). Super Fantasy Kingdom and its assets retain their respective ownership.

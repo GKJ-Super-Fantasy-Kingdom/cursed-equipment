@@ -1,11 +1,13 @@
 param(
     [Parameter(Mandatory)] [string] $CopiedSave,
-    [string] $GameDir = 'D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom',
-    [string] $ProfileDir = "$env:APPDATA\Thunderstore Mod Manager\DataFolder\SuperFantasyKingdom\profiles\GKJ - Controller Test",
+    [string] $GameDir = $env:GameDir,
+    [string] $ProfileDir = $env:ProfileDir,
     [string] $PluginDll
 )
 # Run under Windows PowerShell 5.1 for the installed HarmonyX IL reader.
 $ErrorActionPreference = 'Stop'
+if (!$GameDir) { throw 'Set GameDir or pass -GameDir to select the Super Fantasy Kingdom installation.' }
+if (!$ProfileDir) { throw 'Set ProfileDir or pass -ProfileDir to select the BepInEx profile root.' }
 if (!$PluginDll) { $PluginDll = Join-Path $PSScriptRoot "../bin/Release/netstandard2.1/CursedEquipment.dll" }
 $core = Join-Path $ProfileDir 'BepInEx/core'
 $managed = Join-Path $GameDir 'Super Fantasy Kingdom_Data/Managed'

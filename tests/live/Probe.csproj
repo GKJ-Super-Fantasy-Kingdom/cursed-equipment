@@ -1,8 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <SfkNeedsGame>true</SfkNeedsGame>
+    <SfkNeedsLoader>true</SfkNeedsLoader>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <Managed>D:/SteamLibrary/steamapps/common/Super Fantasy Kingdom/Super Fantasy Kingdom_Data/Managed</Managed>
-    <Core>$(APPDATA)/Thunderstore Mod Manager/DataFolder/SuperFantasyKingdom/profiles/GKJ - Controller Test/BepInEx/core</Core>
+    <Managed>$(GameDir)/Super Fantasy Kingdom_Data/Managed</Managed>
+    <Core>$(ProfileDir)/BepInEx/core</Core>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Assembly-CSharp;UnityEngine;UnityEngine.CoreModule;UnityEngine.Physics2DModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.ScreenCaptureModule;UnityEngine.TextRenderingModule;UnityEngine.ImageConversionModule;Unity.InputSystem;Unity.TextMeshPro">

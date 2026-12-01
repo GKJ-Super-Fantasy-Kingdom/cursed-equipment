@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.8 - 2026-12-01
+
+- Verify compatibility with Super Fantasy Kingdom 0.8.071.
+- Ask players to report an issue only if they encounter a problem while using the mod on an unverified build.
+
 ## 0.2.7
 
 - Use the native stepped Buy outline on actionable cursed offers during hover, focus and press. Unaffordable offers keep the native muted price and show the shortfall.
